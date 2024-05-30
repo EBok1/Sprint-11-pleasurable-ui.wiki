@@ -1,6 +1,6 @@
 Welcome to the Sprint-11-pleasurable-ui wiki!
 
-### inhoud: 
+### Inhoud: 
 - [Analyseren](https://github.com/EBok1/Sprint-11-pleasurable-ui/wiki/1.Analyseren)
 - [Ontwerpen](https://github.com/EBok1/Sprint-11-pleasurable-ui/wiki/2.Ontwerpen)
 - [Bouwen](https://github.com/EBok1/Sprint-11-pleasurable-ui/wiki/3.Bouwen)
