@@ -7,6 +7,6 @@ Welcome to the Sprint-11-pleasurable-ui wiki!
 - [Integreren](https://github.com/EBok1/Sprint-11-pleasurable-ui/wiki/4.Integreren)
 - [Testen](https://github.com/EBok1/Sprint-11-pleasurable-ui/wiki/5.Testen)
 
-Opdracht:
+### Opdracht:
 Ontwerp en maak voor een opdrachtgever een interface waar gebruikers blij van worden. <br>
 Je leert hoe je met een team een interactieve website kan ontwerpen en maken.
