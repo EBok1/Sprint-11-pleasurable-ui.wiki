@@ -1,3 +1,47 @@
+### Presentatie voorbereiden 
+**Begin:** <br>
+Ik wil graag twee dingen laten zien die ik gemaakt heb. Als eerste de like button die ik heb ontworpen en daarna de home pagina. Hier heb ik een aantal aanpassingen gedaan aan de lay-out. <br>
+
+**Midden:** <br>
+Op de detailpagina van de initiatieven kun je de like button vinden. Als je hier op klikt komen er kleine hartjes uit aan de bovenkant. In dit geval loopt de teller op, maar ook als je het initiatief weer unliked. <br>
+
+Hier op de home pagina heb ik een aantal dingen aangepast. Als eerst heb ik het lettertype aangepast van de titel en de quote er onder. <br>
+Daarnaast heb ik de kleuren van de website iets aangepast, ik heb voor een lichtere kleur groen gekozen om wat meer sfeer te creëren. <br>
+Als laatste heb ik de initiatieven een omlijning gegeven en wanneer je hier met je muis overheen beweegt gaan ze een soort van schudden. <br>
+
+**Eind:** <br>
+Ik heb dus als eerst mijn like button laten zien en vervolgens de verandering van de styling van de pagina. <br>
+Graag ontvang ik feedback als er iets verbeterd kan worden en op welke manier. <br>
+
+**Vragen:** <br>
+**Doel** <br>
+- Wie is het publiek? 
+- Waarom geef je een presentatie? 
+- Wat is de boodschap?
+
+**Inhoud** <br>
+- Wat ga je vertellen en laten zien om je doel te bereiken? 
+Het product, het proces, de belangrijke inzichten en/of leermomenten en/of code
+Ontwerp keuzes en uitwerking 
+
+**Vorm** <br>
+- Hoe ga je verhaal presenteren? 
+- Is het een verhaal, verslag of betoog? 
+- Is het een Q&A?
+- Ga je het met 2 mensen presenteren? 
+- Ga je live-code? 
+- Wil je iets laten zien? Slides of een video? Code? 
+
+**Structuur** <br>
+- Begin, midden en eind 
+- Wat kan het publiek verwachten? 
+- Welke onderdelen wil je vertellen om je doel te bereiken?
+- In welke volgorde? En hoe lang duurt het?  
+
+**Middelen** <br>
+Waar is de presentatie en welke spullen heb je nodig? 
+
+
 ### Feedback van Larissa
 **Wiki feedback:**
 - _Het is duidelijk hoe de interactie werkt. Waarom wel? Waarom niet?_
